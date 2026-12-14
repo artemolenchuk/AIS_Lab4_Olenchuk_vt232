@@ -1,0 +1,2 @@
+# Only the lecture benchmark requires this package; flashcards.py uses Python stdlib.
+openai
